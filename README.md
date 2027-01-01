@@ -1,6 +1,6 @@
 # Large Language Models for Vibe Coders · Reader Labs
 
-Run the local companion exercises for Nathan Tran’s *Large Language Models for Vibe Coders* (AI Engineering Series, Book 01). Clone the repository with `git clone https://github.com/Vanguard-Ink/llm-for-vibe-coders-labs.git` or download and extract its ZIP. Keep all three part folders together so Part III can read the Part II policy. [Companion repository](https://github.com/Vanguard-Ink/llm-for-vibe-coders-labs)
+Run the local companion exercises for Nathan Tran’s *Large Language Models for Vibe Coders* (AI Engineering Series, Book 01). Clone the repository with `git clone https://github.com/Fieldwork-Editorial/llm-for-vibe-coders-labs.git` or download and extract its ZIP. Keep all three part folders together so Part III can read the Part II policy. [Companion repository](https://github.com/Fieldwork-Editorial/llm-for-vibe-coders-labs)
 
 Use **Python 3.11 or later**. The labs require **zero API keys** and make no inference calls. Parts II and III use only the standard library. Install `tiktoken==0.12.0` for Part I’s real tokenizer counts. The package install and first use of `o200k_base` and `cl100k_base` may download public files. Once cached, the labs can run offline.
 
@@ -50,16 +50,16 @@ Change to the directory in the first column before running a command. Relative r
 
 | Part and directory | Command | Exercises |
 | --- | --- | --- |
-| I · `part-01` | `python -B labs.py all` | Run C01–C03 and write `c03-report.json`. |
+| I · `part-01` | `python -B labs.py all` | Run C01-C03 and write `c03-report.json`. |
 | I · `part-01` | `python -B labs.py c01` | UTF-8, toy BPE, tokenizer counts, and next-token loss. |
 | I · `part-01` | `python -B labs.py c02` | Decoder trace, attention ablation, and cosine retrieval. |
 | I · `part-01` | `python -B labs.py c03` | Context diagnostics, usage estimates, and retry costs. |
-| II · `part-02` | `python -B labs.py all --replay part-ii.json` | Run C04–C07. |
+| II · `part-02` | `python -B labs.py all --replay part-ii.json` | Run C04-C07. |
 | II · `part-02` | `python -B labs.py c04` | Temperature, top-p, and midpoint sampling. |
 | II · `part-02` | `python -B labs.py c05 --replay prompt-replay.json` | Instructions, examples, and policy decisions. |
 | II · `part-02` | `python -B labs.py c06 --replay claim-replay.json` | Ground claims in dated records. |
 | II · `part-02` | `python -B labs.py c07 --replay reasoning-replay.json` | Compare costs per accepted result. |
-| III · `part-03` | `python -B labs.py all --replay part-iii.json` | Run C08–C10. |
+| III · `part-03` | `python -B labs.py all --replay part-iii.json` | Run C08-C10. |
 | III · `part-03` | `python -B labs.py c08` | Step through SGD and rank-one LoRA. |
 | III · `part-03` | `python -B labs.py c09 --replay vision-replay.json` | Grade extraction and abstention against the label keys. |
 | III · `part-03` | `python -B labs.py c10 --replay capstone-a.json` | Run the four-route capstone replay. |
